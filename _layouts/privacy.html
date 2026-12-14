@@ -29,9 +29,6 @@
       --canvas: var(--gold-100);
       --line: var(--gold-200);
       --card: #ffffff;
-      --alert-bg: var(--gold-100);
-      --alert-border: var(--gold);
-      --alert-ink: var(--gold);
     }
 
     * { box-sizing: border-box; }
@@ -160,19 +157,6 @@
     .doc ul { padding-left: 1.2rem; }
     .doc li { margin: 0.35rem 0; }
 
-    .location-callout {
-      background: var(--alert-bg);
-      border: 1px solid var(--gold-400);
-      border-left: 5px solid var(--alert-border);
-      border-radius: 12px;
-      padding: 1rem 1.15rem 1.15rem;
-      margin: 1rem 0 1.4rem;
-    }
-
-    .location-callout > p:first-child { margin-top: 0; }
-    .location-callout > *:last-child { margin-bottom: 0; }
-    .location-callout h3 { color: var(--alert-ink); margin-top: 0.9rem; }
-
     .contact-box {
       background: var(--gold-50);
       border-radius: 12px;
@@ -197,7 +181,7 @@
       body { background: #fff; }
       .masthead { border-bottom-width: 2px; }
       .toc, .site-footer { display: none; }
-      .doc, .location-callout { box-shadow: none; }
+      .doc { box-shadow: none; }
     }
   </style>
 </head>
@@ -217,7 +201,6 @@
       <ol>
         <li><a href="#informacion-recopilada">Información recopilada</a></li>
         <li><a href="#uso-de-informacion">Uso de información</a></li>
-        <li><a href="#ubicacion">Datos de ubicación</a></li>
         <li><a href="#proteccion">Protección de la información</a></li>
         <li><a href="#derechos">Derechos del usuario</a></li>
         <li><a href="#cambios">Cambios en la política</a></li>

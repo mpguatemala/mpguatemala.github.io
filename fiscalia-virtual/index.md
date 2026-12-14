@@ -3,7 +3,7 @@ layout: privacy
 title: Política de Privacidad | Fiscalía Virtual
 heading: Política de Privacidad — Fiscalía Virtual
 description: Política de privacidad y términos de uso de la aplicación Fiscalía Virtual del Ministerio Público de Guatemala.
-updated: 27 de agosto de 2026
+updated: 14 de diciembre de 2026
 ---
 
 El Departamento Informático Fiscal y Técnico del Ministerio Público de Guatemala se compromete a proteger la privacidad de los usuarios de **Fiscalía Virtual**. Esta política de privacidad describe cómo se recopila, utiliza y protege la información del usuario en la aplicación.
@@ -15,18 +15,6 @@ Para proporcionar y mantener nuestro Servicio, incluido el seguimiento del uso d
 <h2 id="uso-de-informacion">Uso de Información</h2>
 
 Los Datos Personales que nos facilite pueden darle acceso a diferentes funcionalidades del Servicio que están a su disposición como usuario registrado, así como para ponernos en contacto con usted por correo electrónico, llamadas telefónicas, SMS u otras formas equivalentes de comunicación electrónica, como las notificaciones push de una aplicación móvil sobre actualizaciones o comunicaciones informativas relacionadas con las funcionalidades, productos o servicios contratados, incluidas las actualizaciones de seguridad, cuando sea necesario o razonable para su implementación.
-
-<h2 id="ubicacion">Recopilación y Uso de Datos de Ubicación</h2>
-
-<aside class="location-callout">
-  <p>El Ministerio Público de Guatemala está profundamente comprometido con la seguridad y privacidad de nuestras usuarias. Para el correcto funcionamiento de la funcionalidad <strong>«Botón de Pánico»</strong>, diseñada para brindar asistencia inmediata y en tiempo real a mujeres que se encuentran en situaciones de violencia o peligro, nuestra aplicación requiere acceder a los datos de ubicación exacta y aproximada de su dispositivo.</p>
-  <h3>¿Cuándo se recopila la ubicación?</h3>
-  <p>Los datos de ubicación únicamente comienzan a recopilarse en el momento exacto en que la usuaria activa de forma voluntaria la alerta mediante el «Botón de Pánico». La aplicación no rastrea ni recopila su ubicación en circunstancias normales antes de presionar este botón.</p>
-  <h3>Finalidad del uso de datos</h3>
-  <p>Una vez activada la alerta, la aplicación recopila la ubicación inicial para enviar un reporte inmediato a la institución. Posteriormente, mediante un proceso en segundo plano (long-polling), la aplicación continuará transmitiendo la ubicación actualizada cada cincuenta (50) segundos. Esto se realiza con el único propósito de mantener un rastreo en tiempo real en caso de que la víctima se movilice del lugar, permitiendo la coordinación efectiva y el despliegue de la Policía Nacional Civil (PNC) para su auxilio.</p>
-  <h3>Almacenamiento y Terceros</h3>
-  <p>La última ubicación transmitida quedará registrada y resguardada de forma segura en las bases de datos oficiales de nuestra Institución. El Ministerio Público no comparte, vende ni transfiere estos datos de ubicación con ninguna entidad tercera, privada o comercial. El acceso a esta información está estrictamente limitado a las autoridades competentes encargadas de la atención de la emergencia y seguridad pública.</p>
-</aside>
 
 <h2 id="proteccion">Protección de la Información</h2>
 
